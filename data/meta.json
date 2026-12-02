@@ -1,20 +1,20 @@
 {
- "build": "4ffd76750403",
+ "build": "2517161ae988",
  "updated": "2026-12-02",
- "papers": 309275,
- "with_abstract": 219074,
+ "papers": 310650,
+ "with_abstract": 219241,
  "files": {
   "core": {
    "name": "core.json.gz",
-   "bytes": 17364948
+   "bytes": 17434649
   },
   "doi": {
    "name": "doi.json.gz",
-   "bytes": 1187743
+   "bytes": 1194182
   },
   "abs": {
    "name": "abs.json.gz",
-   "bytes": 43082169
+   "bytes": 43094122
   }
  },
  "categories": [
@@ -53,14 +53,14 @@
    "label": "T-RO",
    "color": "#1f77b4",
    "category": "Robotics",
-   "n": 3602
+   "n": 3640
   },
   {
    "id": "ijrr",
    "label": "IJRR",
    "color": "#4c9fda",
    "category": "Robotics",
-   "n": 2309
+   "n": 2312
   },
   {
    "id": "scirob",
@@ -74,14 +74,14 @@
    "label": "RAL",
    "color": "#0a5fa8",
    "category": "Robotics",
-   "n": 11485
+   "n": 11598
   },
   {
    "id": "jirs",
    "label": "JIRS",
    "color": "#6baed6",
    "category": "Robotics",
-   "n": 3546
+   "n": 3549
   },
   {
    "id": "icra",
@@ -102,84 +102,84 @@
    "label": "T-CST",
    "color": "#1a7a1a",
    "category": "Control Theory",
-   "n": 5115
+   "n": 5158
   },
   {
    "id": "tac",
    "label": "T-AC",
    "color": "#2ca02c",
    "category": "Control Theory",
-   "n": 12635
+   "n": 12707
   },
   {
    "id": "automatica",
    "label": "Automatica",
    "color": "#52be52",
    "category": "Control Theory",
-   "n": 11110
+   "n": 11147
   },
   {
    "id": "cep",
    "label": "CEP",
    "color": "#27ae60",
    "category": "Control Theory",
-   "n": 9114
+   "n": 9147
   },
   {
    "id": "jas",
    "label": "JAS",
    "color": "#16a085",
    "category": "Control Theory",
-   "n": 2040
+   "n": 2047
   },
   {
    "id": "ijrnc",
    "label": "IJRNC",
    "color": "#98df8a",
    "category": "Control Theory",
-   "n": 7091
+   "n": 7100
   },
   {
    "id": "nonlindyn",
    "label": "NonlinDyn",
    "color": "#3d8c3d",
    "category": "Control Theory",
-   "n": 14611
+   "n": 14626
   },
   {
    "id": "jfi",
    "label": "JFI",
    "color": "#74c476",
    "category": "Control Theory",
-   "n": 8310
+   "n": 8343
   },
   {
    "id": "mechatronics",
    "label": "Mechatronics",
    "color": "#e67e22",
    "category": "Mechatronics",
-   "n": 3444
+   "n": 3449
   },
   {
    "id": "tmech",
    "label": "T-Mech",
    "color": "#ff7f0e",
    "category": "Mechatronics",
-   "n": 6409
+   "n": 6484
   },
   {
    "id": "tie",
    "label": "T-IE",
    "color": "#d62728",
    "category": "Mechatronics",
-   "n": 19642
+   "n": 19731
   },
   {
    "id": "tii",
    "label": "T-II",
    "color": "#e07070",
    "category": "Mechatronics",
-   "n": 9838
+   "n": 9938
   },
   {
    "id": "aim",
@@ -193,42 +193,42 @@
    "label": "ESWA",
    "color": "#f39c12",
    "category": "AI & Systems",
-   "n": 31076
+   "n": 31216
   },
   {
    "id": "iotj",
    "label": "IoT-J",
    "color": "#d4ac0d",
    "category": "AI & Systems",
-   "n": 19847
+   "n": 19975
   },
   {
    "id": "jaircraft",
    "label": "J.Aircraft",
    "color": "#6a1b9a",
    "category": "Aerospace",
-   "n": 5249
+   "n": 5283
   },
   {
    "id": "taes",
    "label": "T-AES",
    "color": "#9467bd",
    "category": "Aerospace",
-   "n": 9018
+   "n": 9113
   },
   {
    "id": "jgcd",
    "label": "JGCD",
    "color": "#c5b0d5",
    "category": "Aerospace",
-   "n": 5619
+   "n": 5633
   },
   {
    "id": "ast",
    "label": "AST",
    "color": "#7b4d9e",
    "category": "Aerospace",
-   "n": 11431
+   "n": 11499
   },
   {
    "id": "unmanned",
@@ -242,28 +242,28 @@
    "label": "Drones",
    "color": "#c0392b",
    "category": "UAV",
-   "n": 4079
+   "n": 4080
   },
   {
    "id": "tits",
    "label": "T-ITS",
    "color": "#8c564b",
    "category": "Vehicle",
-   "n": 11696
+   "n": 11760
   },
   {
    "id": "tvt",
    "label": "T-VT",
    "color": "#c49c94",
    "category": "Vehicle",
-   "n": 20722
+   "n": 20866
   },
   {
    "id": "tiv",
    "label": "T-IV",
    "color": "#5b3a29",
    "category": "Vehicle",
-   "n": 2113
+   "n": 2125
   }
  ]
 }
