@@ -1,5 +1,5 @@
 """
-Step 2c: 학회 논문 초록 보충 (OpenAlex, DOI 조회)
+Step 2c: 학회·Crossref 보충 논문 초록 보충 (OpenAlex, DOI 조회)
 --------------------------------------------------
 학회 논문은 Crossref로 수집하는데 Crossref에는 초록이 없다. OpenAlex는 학회 논문의
 소속 학회 정보는 비어 있어도 초록은 갖고 있으므로, DOI 50개씩 묶어 초록만 받아온다.
@@ -96,8 +96,12 @@ def main():
     if CACHE_FILE.exists():
         cache = json.loads(CACHE_FILE.read_text(encoding="utf-8"))
 
+    # 학회 논문 + step3이 Crossref에서 보충한 저널 논문(key가 crossref:)
+    def target(p):
+        return p.get("venue") in labels or (p.get("key") or "").startswith("crossref:")
+
     todo = [p["doi"].lower() for p in papers
-            if p.get("venue") in labels and p.get("doi") and p["doi"].lower() not in cache]
+            if target(p) and p.get("doi") and not p.get("abstract") and p["doi"].lower() not in cache]
     todo = list(dict.fromkeys(todo))
     n_req = (len(todo) + BATCH - 1) // BATCH
     print(f"학회 논문 초록: 확보 {len(cache):,} / 남음 {len(todo):,} ({n_req:,} 요청)", flush=True)
@@ -126,10 +130,11 @@ def main():
     papers = json.loads(ALL_FILE.read_text(encoding="utf-8"))
     filled = 0
     for p in papers:
-        if p.get("venue") in labels:
+        if target(p):
             ab = cache.get((p.get("doi") or "").lower())
-            if ab:
+            if ab and not p.get("abstract"):
                 p["abstract"] = ab
+            if p.get("abstract") and p.get("venue") in labels:
                 filled += 1
     ALL_FILE.write_text(json.dumps(papers, ensure_ascii=False, indent=2), encoding="utf-8")
     total = sum(1 for p in papers if p.get("venue") in labels)

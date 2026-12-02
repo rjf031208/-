@@ -36,8 +36,9 @@ GH_TOKEN=ghp_... python update.py --push
 |---|---|---|---|
 | 저널 28종의 논문·초록 | OpenAlex (ISSN) | `step1_extra_openalex.py` | 하루 무료 요청 한도가 있음. 소진되면 `[중단]`을 출력하고 멈추며, 한국 시간 오전 9시 이후 다시 실행하면 이어서 진행 |
 | 학회 3종 (ICRA·IROS·AIM) | Crossref (프로시딩 제목) | `step1c_crossref_conf.py` | OpenAlex는 학회 논문의 소속 정보가 비어 있어 목록 수집에는 쓸 수 없음 |
-| 학회 논문 초록 | OpenAlex (DOI) | `step2c_conf_abstracts.py` | 하루 한도가 소진되면 받은 데까지 저장하고 다음 실행 때 이어받음 |
+| 학회·보충 논문 초록 | OpenAlex (DOI) | `step2c_conf_abstracts.py` | 하루 한도가 소진되면 받은 데까지 저장하고 다음 실행 때 이어받음 |
 | 인용수 (전체) | Crossref (ISSN) | `step3_crossref_cites.py` | 무료·무제한. 매 업데이트마다 전량 갱신 |
+| 저널 누락 논문 보충 | Crossref (ISSN) | `step3_crossref_cites.py` | OpenAlex에 없는 논문(DOI·제목 모두 불일치)을 추가. 초록은 step2c가 채움 |
 | 초록 보충 | 로컬 캐시 | `step2_batch_enrich.py --no-refresh` | API 호출 없음 |
 | 배포 파일 | — | `_make_papers_json.py` | `data/` 아래 4개 파일 + `papers.json`(로컬용) |
 
@@ -68,6 +69,7 @@ GH_TOKEN=ghp_... python update.py --push
 - **IEEE의 옛 학회 레코드(대략 2010년 이전)는 발행일이 비어 있다.** 발행일 필터만 쓰면 ICRA 2005 같은 연도가 통째로 빠진다. `step1c`는 이 구간을 등록일 기준으로 한 번 더 훑는다.
 - **수집 규칙을 바꿨으면** `crossref_raw/`를 비우고 `python step1c_crossref_conf.py --prune`으로 전체 재수집해야 옛 규칙으로 들어온 레코드가 지워진다.
 - **부분 수집분은 캐시하지 않는다.** 요청이 끝내 실패하면 예외로 멈춘다. 캐시 파일이 있다는 것은 그 연도가 끝까지 수집됐다는 뜻이다.
+- **OpenAlex와 Crossref의 연도 기준이 다르다.** OpenAlex는 IEEE early access 온라인 공개일, Crossref는 권호 연도를 쓰는 경우가 많다. 연도별 편수를 Crossref와 비교하면 최근 연도가 적어 보이지만 대부분 전년도로 들어가 있는 것이다. 누락 여부는 DOI로 확인할 것.
 - **수집 종료 연도는 `END_YEAR`(올해 + 1)로 자동 계산된다.** 연도를 숫자로 적어 넣지 말 것.
 - **로컬에서 사이트를 보려면** `serve.bat`을 실행한다. `explorer.html`을 파일로 직접 열면 브라우저가 데이터 로딩을 막는다.
 
