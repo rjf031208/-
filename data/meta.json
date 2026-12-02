@@ -1,20 +1,20 @@
 {
- "build": "173c0dbbf903",
- "updated": "2026-11-16",
- "papers": 306230,
+ "build": "add2fc8f17be",
+ "updated": "2026-12-02",
+ "papers": 308043,
  "with_abstract": 211231,
  "files": {
   "core": {
    "name": "core.json.gz",
-   "bytes": 17173293
+   "bytes": 17288579
   },
   "doi": {
    "name": "doi.json.gz",
-   "bytes": 1176892
+   "bytes": 1183311
   },
   "abs": {
    "name": "abs.json.gz",
-   "bytes": 41549501
+   "bytes": 41559667
   }
  },
  "categories": [
@@ -88,14 +88,14 @@
    "label": "ICRA",
    "color": "#08306b",
    "category": "Robotics",
-   "n": 25167
+   "n": 25423
   },
   {
    "id": "iros",
    "label": "IROS",
    "color": "#2b7bba",
    "category": "Robotics",
-   "n": 23678
+   "n": 25235
   },
   {
    "id": "tcst",
