@@ -1,20 +1,20 @@
 {
- "build": "add2fc8f17be",
+ "build": "4ffd76750403",
  "updated": "2026-12-02",
- "papers": 308043,
- "with_abstract": 211231,
+ "papers": 309275,
+ "with_abstract": 219074,
  "files": {
   "core": {
    "name": "core.json.gz",
-   "bytes": 17288579
+   "bytes": 17364948
   },
   "doi": {
    "name": "doi.json.gz",
-   "bytes": 1183311
+   "bytes": 1187743
   },
   "abs": {
    "name": "abs.json.gz",
-   "bytes": 41559667
+   "bytes": 43082169
   }
  },
  "categories": [
@@ -53,35 +53,35 @@
    "label": "T-RO",
    "color": "#1f77b4",
    "category": "Robotics",
-   "n": 3591
+   "n": 3602
   },
   {
    "id": "ijrr",
    "label": "IJRR",
    "color": "#4c9fda",
    "category": "Robotics",
-   "n": 2298
+   "n": 2309
   },
   {
    "id": "scirob",
    "label": "Sci-Rob",
    "color": "#17becf",
    "category": "Robotics",
-   "n": 978
+   "n": 985
   },
   {
    "id": "ral",
    "label": "RAL",
    "color": "#0a5fa8",
    "category": "Robotics",
-   "n": 11449
+   "n": 11485
   },
   {
    "id": "jirs",
    "label": "JIRS",
    "color": "#6baed6",
    "category": "Robotics",
-   "n": 3542
+   "n": 3546
   },
   {
    "id": "icra",
@@ -102,84 +102,84 @@
    "label": "T-CST",
    "color": "#1a7a1a",
    "category": "Control Theory",
-   "n": 5112
+   "n": 5115
   },
   {
    "id": "tac",
    "label": "T-AC",
    "color": "#2ca02c",
    "category": "Control Theory",
-   "n": 12602
+   "n": 12635
   },
   {
    "id": "automatica",
    "label": "Automatica",
    "color": "#52be52",
    "category": "Control Theory",
-   "n": 11101
+   "n": 11110
   },
   {
    "id": "cep",
    "label": "CEP",
    "color": "#27ae60",
    "category": "Control Theory",
-   "n": 9093
+   "n": 9114
   },
   {
    "id": "jas",
    "label": "JAS",
    "color": "#16a085",
    "category": "Control Theory",
-   "n": 2020
+   "n": 2040
   },
   {
    "id": "ijrnc",
    "label": "IJRNC",
    "color": "#98df8a",
    "category": "Control Theory",
-   "n": 7063
+   "n": 7091
   },
   {
    "id": "nonlindyn",
    "label": "NonlinDyn",
    "color": "#3d8c3d",
    "category": "Control Theory",
-   "n": 14593
+   "n": 14611
   },
   {
    "id": "jfi",
    "label": "JFI",
    "color": "#74c476",
    "category": "Control Theory",
-   "n": 8260
+   "n": 8310
   },
   {
    "id": "mechatronics",
    "label": "Mechatronics",
    "color": "#e67e22",
    "category": "Mechatronics",
-   "n": 3442
+   "n": 3444
   },
   {
    "id": "tmech",
    "label": "T-Mech",
    "color": "#ff7f0e",
    "category": "Mechatronics",
-   "n": 6379
+   "n": 6409
   },
   {
    "id": "tie",
    "label": "T-IE",
    "color": "#d62728",
    "category": "Mechatronics",
-   "n": 19593
+   "n": 19642
   },
   {
    "id": "tii",
    "label": "T-II",
    "color": "#e07070",
    "category": "Mechatronics",
-   "n": 9795
+   "n": 9838
   },
   {
    "id": "aim",
@@ -193,77 +193,77 @@
    "label": "ESWA",
    "color": "#f39c12",
    "category": "AI & Systems",
-   "n": 30890
+   "n": 31076
   },
   {
    "id": "iotj",
    "label": "IoT-J",
    "color": "#d4ac0d",
    "category": "AI & Systems",
-   "n": 19543
+   "n": 19847
   },
   {
    "id": "jaircraft",
    "label": "J.Aircraft",
    "color": "#6a1b9a",
    "category": "Aerospace",
-   "n": 5239
+   "n": 5249
   },
   {
    "id": "taes",
    "label": "T-AES",
    "color": "#9467bd",
    "category": "Aerospace",
-   "n": 8973
+   "n": 9018
   },
   {
    "id": "jgcd",
    "label": "JGCD",
    "color": "#c5b0d5",
    "category": "Aerospace",
-   "n": 5599
+   "n": 5619
   },
   {
    "id": "ast",
    "label": "AST",
    "color": "#7b4d9e",
    "category": "Aerospace",
-   "n": 11337
+   "n": 11431
   },
   {
    "id": "unmanned",
    "label": "UnmannedSys",
    "color": "#e74c3c",
    "category": "UAV",
-   "n": 731
+   "n": 735
   },
   {
    "id": "drones",
    "label": "Drones",
    "color": "#c0392b",
    "category": "UAV",
-   "n": 4042
+   "n": 4079
   },
   {
    "id": "tits",
    "label": "T-ITS",
    "color": "#8c564b",
    "category": "Vehicle",
-   "n": 11660
+   "n": 11696
   },
   {
    "id": "tvt",
    "label": "T-VT",
    "color": "#c49c94",
    "category": "Vehicle",
-   "n": 20621
+   "n": 20722
   },
   {
    "id": "tiv",
    "label": "T-IV",
    "color": "#5b3a29",
    "category": "Vehicle",
-   "n": 2093
+   "n": 2113
   }
  ]
 }
