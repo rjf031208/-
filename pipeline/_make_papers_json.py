@@ -67,7 +67,8 @@ _JUNK_PATTERNS = re.compile(
     r"|^(Front|Back|Inside)\s+(Cover|Matter)\b"   # Front Cover, Back Cover 등
     r"|^Cover\s+(Page|Image)\b"                   # Cover Page, Cover Image
     r"|^Table\s+of\s+Contents"                    # 목차
-    r"|^(Errata|Erratum|Correction\s+to\b)"       # 정오표
+    r"|^(Errata|Erratum|Corrigendum|Corrections?\s+to\b)"  # 정오표
+    r"|^editorial\s+board$|^call\s+for\s+papers$"  # 편집위원 명단, 원고 모집
     r"|^(Obituary|In\s+Memoriam)\b"               # 부고
     r"|^Masthead\b"                               # 판권면
     r"|^</"                                       # XML 오염 레코드 (</title> 등으로 시작)
@@ -158,6 +159,8 @@ def main():
     papers = [p for p in papers if not is_junk(p)]
     print(f"  비논문 항목 제거: {before - len(papers):,}개 제외 → {len(papers):,}개 남음")
     slimmed = [slim(p) for p in papers]
+    dois = [p["d"].lower() for p in slimmed if p["d"]]
+    assert len(dois) == len(set(dois)), "DOI 중복 레코드 — step1/step3 병합 로직 확인 필요"
     # 기본 화면(최신순)과 같은 순서로 저장
     slimmed.sort(key=lambda p: (-p["y"], -p["c"]))
 
