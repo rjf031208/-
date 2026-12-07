@@ -1,20 +1,20 @@
 {
- "build": "2517161ae988",
- "updated": "2026-12-02",
- "papers": 310650,
- "with_abstract": 219241,
+ "build": "0bbcedb01433",
+ "updated": "2026-12-07",
+ "papers": 310243,
+ "with_abstract": 219121,
  "files": {
   "core": {
    "name": "core.json.gz",
-   "bytes": 17434649
+   "bytes": 17401295
   },
   "doi": {
    "name": "doi.json.gz",
-   "bytes": 1194182
+   "bytes": 1192662
   },
   "abs": {
    "name": "abs.json.gz",
-   "bytes": 43094122
+   "bytes": 43080896
   }
  },
  "categories": [
@@ -53,14 +53,14 @@
    "label": "T-RO",
    "color": "#1f77b4",
    "category": "Robotics",
-   "n": 3640
+   "n": 3633
   },
   {
    "id": "ijrr",
    "label": "IJRR",
    "color": "#4c9fda",
    "category": "Robotics",
-   "n": 2312
+   "n": 2306
   },
   {
    "id": "scirob",
@@ -74,7 +74,7 @@
    "label": "RAL",
    "color": "#0a5fa8",
    "category": "Robotics",
-   "n": 11598
+   "n": 11573
   },
   {
    "id": "jirs",
@@ -102,28 +102,28 @@
    "label": "T-CST",
    "color": "#1a7a1a",
    "category": "Control Theory",
-   "n": 5158
+   "n": 5154
   },
   {
    "id": "tac",
    "label": "T-AC",
    "color": "#2ca02c",
    "category": "Control Theory",
-   "n": 12707
+   "n": 12687
   },
   {
    "id": "automatica",
    "label": "Automatica",
    "color": "#52be52",
    "category": "Control Theory",
-   "n": 11147
+   "n": 11110
   },
   {
    "id": "cep",
    "label": "CEP",
    "color": "#27ae60",
    "category": "Control Theory",
-   "n": 9147
+   "n": 9134
   },
   {
    "id": "jas",
@@ -137,49 +137,49 @@
    "label": "IJRNC",
    "color": "#98df8a",
    "category": "Control Theory",
-   "n": 7100
+   "n": 7090
   },
   {
    "id": "nonlindyn",
    "label": "NonlinDyn",
    "color": "#3d8c3d",
    "category": "Control Theory",
-   "n": 14626
+   "n": 14625
   },
   {
    "id": "jfi",
    "label": "JFI",
    "color": "#74c476",
    "category": "Control Theory",
-   "n": 8343
+   "n": 8326
   },
   {
    "id": "mechatronics",
    "label": "Mechatronics",
    "color": "#e67e22",
    "category": "Mechatronics",
-   "n": 3449
+   "n": 3441
   },
   {
    "id": "tmech",
    "label": "T-Mech",
    "color": "#ff7f0e",
    "category": "Mechatronics",
-   "n": 6484
+   "n": 6472
   },
   {
    "id": "tie",
    "label": "T-IE",
    "color": "#d62728",
    "category": "Mechatronics",
-   "n": 19731
+   "n": 19720
   },
   {
    "id": "tii",
    "label": "T-II",
    "color": "#e07070",
    "category": "Mechatronics",
-   "n": 9938
+   "n": 9931
   },
   {
    "id": "aim",
@@ -193,14 +193,14 @@
    "label": "ESWA",
    "color": "#f39c12",
    "category": "AI & Systems",
-   "n": 31216
+   "n": 31071
   },
   {
    "id": "iotj",
    "label": "IoT-J",
    "color": "#d4ac0d",
    "category": "AI & Systems",
-   "n": 19975
+   "n": 19960
   },
   {
    "id": "jaircraft",
@@ -214,21 +214,21 @@
    "label": "T-AES",
    "color": "#9467bd",
    "category": "Aerospace",
-   "n": 9113
+   "n": 9108
   },
   {
    "id": "jgcd",
    "label": "JGCD",
    "color": "#c5b0d5",
    "category": "Aerospace",
-   "n": 5633
+   "n": 5632
   },
   {
    "id": "ast",
    "label": "AST",
    "color": "#7b4d9e",
    "category": "Aerospace",
-   "n": 11499
+   "n": 11457
   },
   {
    "id": "unmanned",
@@ -249,14 +249,14 @@
    "label": "T-ITS",
    "color": "#8c564b",
    "category": "Vehicle",
-   "n": 11760
+   "n": 11750
   },
   {
    "id": "tvt",
    "label": "T-VT",
    "color": "#c49c94",
    "category": "Vehicle",
-   "n": 20866
+   "n": 20855
   },
   {
    "id": "tiv",
