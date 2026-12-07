@@ -1,20 +1,20 @@
 {
- "build": "5c886b09c797",
+ "build": "a06d43bd6988",
  "updated": "2026-12-07",
  "papers": 310840,
  "with_abstract": 220209,
  "files": {
   "core": {
    "name": "core.json.gz",
-   "bytes": 17443502
+   "bytes": 17441822
   },
   "doi": {
    "name": "doi.json.gz",
-   "bytes": 1195605
+   "bytes": 1195319
   },
   "abs": {
    "name": "abs.json.gz",
-   "bytes": 43303824
+   "bytes": 43299780
   }
  },
  "categories": [
