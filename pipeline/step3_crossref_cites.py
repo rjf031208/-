@@ -81,7 +81,7 @@ def fetch_journal_cites(venue: dict) -> dict[str, list]:
 
     cites: dict[str, list] = {}
     cursor = "*"
-    pages = 0
+    pages = total = 0
     while True:
         params = {
             "filter": f"issn:{issn},from-pub-date:{years[0]}-01-01",
@@ -108,6 +108,7 @@ def fetch_journal_cites(venue: dict) -> dict[str, list]:
             raise RuntimeError(f"{label} 수집 실패 — 캐시를 기록하지 않음")
 
         msg = r.json().get("message", {})
+        total = msg.get("total-results", total)
         items = msg.get("items", []) or []
         if not items:
             break
@@ -118,11 +119,14 @@ def fetch_journal_cites(venue: dict) -> dict[str, list]:
                               ((it.get("title") or [""])[0] or "").strip(),
                               _authors(it), _year(it), it.get("type", "")]
         pages += 1
+        # Crossref는 중간 페이지도 ROWS보다 짧게 줄 수 있다 — 빈 페이지가 올 때까지 계속
         cursor = msg.get("next-cursor")
-        if not cursor or len(items) < ROWS:
+        if not cursor:
             break
         time.sleep(0.4)
 
+    if len(cites) < total * 0.98:
+        raise RuntimeError(f"{label} 목록이 잘림 ({len(cites):,}/{total:,}) — 캐시를 기록하지 않음")
     cache.write_text(json.dumps(cites, ensure_ascii=False), encoding="utf-8")
     print(f"  {label:<14} {len(cites):>7,}건 ({pages} 요청)")
     return cites
