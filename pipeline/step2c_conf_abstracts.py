@@ -96,9 +96,9 @@ def main():
     if CACHE_FILE.exists():
         cache = json.loads(CACHE_FILE.read_text(encoding="utf-8"))
 
-    # 학회 논문 + step3이 Crossref에서 보충한 저널 논문(key가 crossref:)
+    # Crossref에서 온 레코드(학회 논문 전부 + step3이 보충한 저널 논문)는 key가 crossref:로 시작한다
     def target(p):
-        return p.get("venue") in labels or (p.get("key") or "").startswith("crossref:")
+        return (p.get("key") or "").startswith("crossref:")
 
     todo = [p["doi"].lower() for p in papers
             if target(p) and p.get("doi") and not p.get("abstract") and p["doi"].lower() not in cache]
